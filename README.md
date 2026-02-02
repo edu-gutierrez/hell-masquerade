@@ -1,5 +1,7 @@
 # HELL MASQUERADE
 
+> *Read this in [Spanish](README_es.md)*
+
 > Game developed in 48 hours for the **Global Game Jam 2026** (Theme: **MASK**).
 
 | Day | Night | Help |

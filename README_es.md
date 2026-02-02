@@ -1,6 +1,9 @@
 # HELL MASQUERADE
 
+> *Lee esto en [Inglés](README.md)*
+
 > Juego desarrollado en 48 horas para la **Global Game Jam 2026** (Tema: **MÁSCARA**).
+
 
 | Día | Noche | Ayuda |
 | :---: | :---: | :---: |
